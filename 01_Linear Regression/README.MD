@@ -9,7 +9,7 @@ This project demonstrates the implementation of Linear Regression using Python a
 - Matplotlib
 - Scikit-learn
 
-## Project Workflow
+## Workflow
 - Import libraries and dataset.
 - Perform data preprocessing.
 - Split data into training and testing sets.
