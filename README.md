@@ -30,26 +30,18 @@ This repository contains practical implementations of various Machine Learning a
 - Bagging
 - Boosting
 - Random Forest
-- AdaBoost
 - Gradient Boosting
 - XGBoost
 
 ### **5. Hyperparameter Tuning**
 - Grid Search CV
-- Randomized Search CV
-- Cross-Validation
 
 ### **6. K-Nearest Neighbors (KNN)**
 - KNN Classification
 - KNN Regression
-- Distance Metrics
-- Choosing Optimal K
 
 ### **7. Support Vector Machine (SVM)**
-- Linear SVM
-- Non-Linear SVM
-- Kernel Functions
-- Support Vector Regression
+- Support Vector Classifier
 
 ### **8. Naive Bayes**
 - Gaussian Naive Bayes
@@ -58,8 +50,6 @@ This repository contains practical implementations of various Machine Learning a
 
 ### **9. Dimensionality Reduction**
 - Principal Component Analysis (PCA)
-- Explained Variance
-- Feature Transformation
 
 ### **10. Resampling Techniques**
 - Random Oversampling
@@ -69,10 +59,7 @@ This repository contains practical implementations of various Machine Learning a
 
 ### **11. Clustering**
 - K-Means Clustering
-- Hierarchical Clustering
-- DBSCAN
 - Elbow Method
-- Silhouette Score
 
 ### **12. Evaluation Metrics**
 
@@ -88,12 +75,6 @@ This repository contains practical implementations of various Machine Learning a
 - Recall
 - F1-Score
 - Confusion Matrix
-- ROC-AUC
-
-**Clustering Metrics**
-- Silhouette Score
-- Davies-Bouldin Index
-- Inertia
 
 ## **Libraries Used**
 - NumPy
