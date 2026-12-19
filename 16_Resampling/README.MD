@@ -41,7 +41,7 @@ This folder demonstrates the implementation of various Resampling Techniques use
 * Random Undersampling
 
 ### Combined Sampling
-* SMOTEENN
+* SMOTE
 * Random Undersampling
 
 ## Evaluation Metrics
