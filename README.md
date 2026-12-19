@@ -1,53 +1,115 @@
 # Machine Learning Using Python
 
-## Overview
-This repository contains practical implementations of various Machine Learning algorithms, data preprocessing techniques, hyperparameter tuning methods, and model evaluation techniques using Python and Scikit-learn.
+## **Overview**
 
-## Topics Covered
+This repository contains practical implementations of various Machine Learning algorithms using Python and Scikit-learn.
 
-### Data Preprocessing
+## **Topics Covered**
+
+### **1. Data Preprocessing**
 - Encoding Techniques
 - Feature Scaling
 - ColumnTransformer
 - Pipeline
 
-### Regression Algorithms
+### **2. Regression Algorithms**
 - Linear Regression
 - Polynomial Regression
 - Decision Tree Regressor
 - Random Forest Regressor
 
-### Classification Algorithms
+### **3. Classification Algorithms**
 - Logistic Regression
 - Decision Tree Classifier
 - Random Forest Classifier
 - KNN Classifier
+- SVM
+- Naive Bayes
 
-### Ensemble Learning
+### **4. Ensemble Learning**
 - Bagging
 - Boosting
+- Random Forest
+- AdaBoost
+- Gradient Boosting
 - XGBoost
 
-### Hyperparameter Tuning
+### **5. Hyperparameter Tuning**
 - Grid Search CV
+- Randomized Search CV
+- Cross-Validation
 
-### Evaluation Metrics
-- Regression Metrics
-- Classification Metrics
+### **6. K-Nearest Neighbors (KNN)**
+- KNN Classification
+- KNN Regression
+- Distance Metrics
+- Choosing Optimal K
 
-## Libraries Used
+### **7. Support Vector Machine (SVM)**
+- Linear SVM
+- Non-Linear SVM
+- Kernel Functions
+- Support Vector Regression
+
+### **8. Naive Bayes**
+- Gaussian Naive Bayes
+- Multinomial Naive Bayes
+- Bernoulli Naive Bayes
+
+### **9. Dimensionality Reduction**
+- Principal Component Analysis (PCA)
+- Explained Variance
+- Feature Transformation
+
+### **10. Resampling Techniques**
+- Random Oversampling
+- Random Undersampling
+- SMOTE
+- Handling Imbalanced Datasets
+
+### **11. Clustering**
+- K-Means Clustering
+- Hierarchical Clustering
+- DBSCAN
+- Elbow Method
+- Silhouette Score
+
+### **12. Evaluation Metrics**
+
+**Regression Metrics**
+- MAE
+- MSE
+- RMSE
+- R² Score
+
+**Classification Metrics**
+- Accuracy
+- Precision
+- Recall
+- F1-Score
+- Confusion Matrix
+- ROC-AUC
+
+**Clustering Metrics**
+- Silhouette Score
+- Davies-Bouldin Index
+- Inertia
+
+## **Libraries Used**
 - NumPy
 - Pandas
 - Matplotlib
 - Seaborn
 - Scikit-learn
+- Imbalanced-learn
 - XGBoost
 
-## Objective
+## **Objective**
 - Understand fundamental Machine Learning concepts.
-- Implement different Machine Learning algorithms.
+- Implement different ML algorithms.
 - Perform data preprocessing and feature transformation.
-- Build efficient Machine Learning pipelines.
-- Optimize model performance using Grid Search CV.
-- Understand and implement KNN for classification and regression.
+- Build ML workflows using ColumnTransformer and Pipeline.
+- Optimize models using hyperparameter tuning.
+- Apply PCA and resampling techniques.
+- Implement clustering algorithms.
 - Evaluate and compare model performance.
