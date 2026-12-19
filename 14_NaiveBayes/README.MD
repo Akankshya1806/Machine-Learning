@@ -34,8 +34,6 @@ This folder demonstrates the implementation of the Naive Bayes Algorithm, a supe
 * Gaussian Naive Bayes
 * Multinomial Naive Bayes
 * Bernoulli Naive Bayes
-* Complement Naive Bayes
-* Categorical Naive Bayes
 
 ## Evaluation Metrics
 
